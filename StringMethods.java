@@ -19,6 +19,6 @@ public class StringMethods {
         // 3. Comparision
         System.out.println("Hello.equals(\"Hello\") : " + s1.equals("Hello"));
         System.out.println("Hello.equalsIgnoreCase(\"hellO\") :" + s1.equalsIgnoreCase("hellO"));
-
+        System.out.println(s1.compareTo("Hell"));
     }
 }
